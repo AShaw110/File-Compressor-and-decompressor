@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.obj
+build/
+.vscode/
+
+test_data/
+temp_*
+*.bin
+*.decompressed
+__pycache__/
